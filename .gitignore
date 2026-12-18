@@ -1,0 +1,11 @@
+# Banco de dados e backups (dados reais, nunca versionar)
+*.icdb
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Planilhas de origem
+*.xlsx
+*.xls

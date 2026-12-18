@@ -1,0 +1,99 @@
+INDUSTRIAL CLEANING - APONTAMENTO DE HORAS
+Versão local (roda no próprio computador, sem internet e sem instalação)
+=====================================================================
+
+O QUE TEM NESTA PASTA
+  Apontamento de Horas.html   O sistema. Abra com o Microsoft Edge ou o Google Chrome.
+  LEIA-ME.txt                 Este guia.
+
+Os dados ficam em UM arquivo separado, com extensão .icdb, que você cria no
+primeiro uso. Esse arquivo é CRIPTOGRAFADO: sem a senha de um dos usuários
+(ou a chave de recuperação), ninguém consegue ler o conteúdo.
+
+
+PRIMEIRO USO (fazer uma vez só)
+---------------------------------------------------------------------
+1. Copie "Apontamento de Horas.html" para o computador onde o sistema será usado
+   (ex.: Documentos\Apontamento de Horas).
+2. Clique com o botão direito no arquivo > Abrir com > Microsoft Edge.
+   (Funciona no Edge e no Chrome. NÃO funciona no Firefox nem no Safari.)
+3. Clique em "Criar banco de dados (primeiro uso)".
+4. Preencha os dois acessos:
+     - Seu acesso: nome, usuário e senha (mínimo de 8 caracteres).
+     - Segundo acesso: nome e usuário da outra pessoa e uma senha
+       provisória; ela cria a própria senha no primeiro acesso.
+5. Clique em "Escolher local e criar" e salve o arquivo .icdb na mesma pasta.
+   O banco já nasce com os setores, os períodos e os feriados nacionais.
+   Cadastre os funcionários em Cadastros > Funcionários.
+6. ANOTE A CHAVE DE RECUPERAÇÃO que aparece na tela, em papel, e guarde em
+   local seguro (longe do computador). Se os dois esquecerem a senha, ela é
+   a ÚNICA forma de recuperar os dados.
+7. Recomendado: em "Usuários e backup", clique em "Escolher pasta de backup"
+   (ver BACKUP abaixo).
+
+Dica: depois de aberto, fixe a aba ou crie um atalho na área de trabalho
+para "Apontamento de Horas.html".
+
+
+USO DO DIA A DIA
+---------------------------------------------------------------------
+- Abra "Apontamento de Horas.html", escolha o usuário e digite a senha.
+  Na primeira vez em cada sessão, o navegador pode perguntar se permite
+  "editar o arquivo": clique em PERMITIR (é o sistema salvando os dados).
+- Tudo é salvo automaticamente no arquivo .icdb a cada alteração.
+  O aviso "Salvo às 14:32", no alto da tela, confirma.
+- Lançar dia: a equipe inteira numa tela. "Turno padrão" preenche
+  entrada/saída; "HE em lote" lança a mesma hora extra para vários.
+  As faixas 50/70/80/100% são calculadas sozinhas:
+    dia útil: 2 h a 50%, 2 h a 70%, o restante a 80%
+    sábado, domingo e feriado: 100%
+- Folha de ponto: o mês de cada funcionário, com impressão para assinatura.
+- Relatórios: Relatório HH, Apuração de HE (com valores), lançamentos
+  detalhados. Todos imprimem e exportam para Excel.
+- Painel: gestão à vista. O botão "Modo TV" deixa em tela cheia e atualiza sozinho.
+- Cadastros: funcionários, setores, períodos (dia 20 ao dia 19), valores por
+  hora e feriados. Inclua os feriados MUNICIPAIS da cidade.
+- Períodos fechados ficam protegidos contra alterações por engano. Para
+  corrigir algo, use o botão "Reabrir período" e depois feche de novo.
+- O sistema se BLOQUEIA sozinho após 30 minutos sem uso (pede a senha de
+  novo). Para bloquear na hora: clique no seu nome > Bloquear.
+
+
+USUÁRIOS
+---------------------------------------------------------------------
+São só dois, ambos administradores (acesso total). Cada alteração registra
+quem a fez.
+- Esqueceu a senha? O outro usuário entra e, em "Usuários e backup", clica em
+  "Definir senha provisória". Se os dois esqueceram, use "Esqueci minha
+  senha" na tela de entrada com a chave de recuperação.
+
+
+BACKUP
+---------------------------------------------------------------------
+O arquivo .icdb é o banco de dados inteiro. Fazer backup = guardar uma cópia
+dele. Como ele é criptografado, a cópia pode ir para pendrive ou nuvem com
+segurança.
+
+Opção 1 - Backup automático diário (já embutido no sistema):
+  Usuários e backup > "Escolher pasta de backup". Escolha uma pasta
+  sincronizada (OneDrive / Google Drive) ou um pendrive. O sistema grava uma
+  cópia por dia ("Backup Apontamento AAAA-MM-DD.icdb") e mantém os 30
+  últimos dias.
+Opção 2 - Backup manual: clique no seu nome > "Fazer backup agora".
+Opção 3 - Rotina externa: qualquer programa que copie o arquivo .icdb
+  (Histórico de Arquivos do Windows, OneDrive, robocopy agendado etc.).
+
+RESTAURAR um backup: clique no seu nome > Sair > "Abrir outro arquivo" e
+escolha o backup. A senha é a mesma da época em que o backup foi feito.
+
+
+CUIDADOS IMPORTANTES
+---------------------------------------------------------------------
+- Use em UM computador de cada vez. Se o mesmo arquivo for aberto em dois
+  lugares ao mesmo tempo, o sistema percebe e para de salvar, para não
+  perder dados (aparece "Arquivo alterado em outro lugar").
+- Não renomeie nem apague o arquivo .icdb. Se mudar de pasta, use
+  "Abrir outro arquivo" na tela de entrada.
+- Limpar os dados de navegação do Edge NÃO apaga seus dados (eles estão no
+  arquivo .icdb); no máximo o sistema pedirá para abrir o arquivo de novo.
+
